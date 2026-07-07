@@ -43,7 +43,7 @@ const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
                 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 // Data model: one entry per month
-const data = MONTHS.map(() => ({ income: 0, expense: 0 }));
+var data = MONTHS.map(() => ({ income: 0, expense: 0 }));
 
 // USD formatter
 const usd = new Intl.NumberFormat('en-US', {
