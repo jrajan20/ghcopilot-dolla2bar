@@ -81,6 +81,14 @@ input[type="number"].d2b-input {
   min-height: 1.2em;
 }
 
+.d2b-username-success {
+  font-size: 0.85rem;
+  color: #198754;
+  margin-top: 0.25rem;
+  min-height: 1.2em;
+  font-weight: 500;
+}
+
 /* Net cell colour coding */
 .net-positive {
   color: #198754;

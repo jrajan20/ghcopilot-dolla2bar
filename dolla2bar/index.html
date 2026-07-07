@@ -21,7 +21,7 @@
 
     <main class="container-lg">
       <!-- Username input -->
-      <div class="mb-4">
+      <form class="mb-4" id="usernameForm" onsubmit="submitUsername(event)" novalidate>
         <label for="usernameInput" class="form-label fw-semibold">Username</label>
         <input
           type="text"
@@ -32,17 +32,17 @@
           oninput="validateUsername(this)"
         />
         <div id="usernameError" class="d2b-username-error"></div>
+        <div id="usernameSuccess" class="d2b-username-success"></div>
         <div class="form-text text-muted">Must be at least 5 characters and contain an uppercase letter, a number, and a special character.</div>
         <button
-          type="button"
+          type="submit"
           class="btn d2b-btn-pink mt-2"
           id="usernameSubmit"
           aria-label="Submit username"
-          onclick="submitUsername()"
         >
           <i class="bi bi-check-lg me-1"></i>Submit
         </button>
-      </div>
+      </form>
 
       <!-- Tab navigation -->
       <ul class="nav nav-tabs mb-3" id="mainTabs" role="tablist">

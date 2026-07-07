@@ -2,17 +2,22 @@
 
 // ── Username validation ──────────────────────────────────────────────
 
-function submitUsername() {
-  const input = document.getElementById('usernameInput');
+function submitUsername(event) {
+  event.preventDefault();
+  const input   = document.getElementById('usernameInput');
+  const successEl = document.getElementById('usernameSuccess');
   validateUsername(input);
   if (input.classList.contains('is-valid')) {
-    alert('Username "' + input.value + '" submitted!');
+    successEl.innerHTML = '<i class="bi bi-check-circle-fill me-1"></i>Username "' + input.value + '" submitted successfully!';
+  } else {
+    successEl.textContent = '';
   }
 }
 
 function validateUsername(input) {
   const value = input.value;
   const errors = [];
+  document.getElementById('usernameSuccess').textContent = '';
 
   if (value.length < 5) errors.push('at least 5 characters');
   if (!/[A-Z]/.test(value)) errors.push('one uppercase letter');
